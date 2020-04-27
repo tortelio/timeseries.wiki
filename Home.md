@@ -8,6 +8,7 @@ This part handles, stores and serves timeseries. This is a simple `erlang` appli
 ### HTTP / WebSocket endpoints
 - `/info`
 - `/save/:token` and `/load/:token` streaming (WebSocket) endpoints
+- `upload/:token`(not implmented) and `/download/:token` endpoints
 
 ### motion storage
 - in-memory
