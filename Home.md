@@ -21,9 +21,9 @@ This part handles, stores and serves timeseries. This is a simple `erlang` appli
 
 ## Info
 ```
-+---------+ "http://<server>/info"                       +--------+
-| Browser |<---------------------------------------------| Server |
-+---------+                                              +--------+
++-------------+ "http://<server>/info"                       +--------+
+| HTTP client |<---------------------------------------------| Server |
++-------------+                                              +--------+
 ```
 
 ## Save motion
